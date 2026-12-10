@@ -1,0 +1,24 @@
+
+MESSAGE 1
+- Tool used: ChatGPT
+- Original prompt: write me an email for my boss
+- Result: A generic email full of placeholders ([manager's name], [your name]) with no specific topic; it vaguely mentions a "work update" without saying anything concrete.
+- Improved prompt: I'm a project manager at Lumio, a 40-person lamp company. Lumio is moving its headquarters to the planet Magrathea and I've decided to follow, so I'm moving in 5 weeks with my family. My manager is Marek. Write an email to Marek asking how the move will work: the exact date and time, what each employee has to prepare, and what the company covers. Keep it polite and professional, under 150 words, in English, with a clear subject line and a short numbered list of my questions.
+- Result: A polite, structured email addressed to Marek about the move to Magrathea, with three numbered questions (date and time, what employees must prepare, what the company covers) and a request for the information.
+- What made the difference: Giving my role, the Magrathea move and Marek's name as context, plus a precise goal, constraints and a numbered format, turned a vague generic template into an email that is specific and ready to send.
+
+MESSAGE 2
+- Tool used: ChatGPT
+- Original prompt: dinner idea
+- Result: A very generic suggestion (grilled chicken with rice and vegetables) as a short list of ingredients, with no quantities, no cooking time, no steps, and nothing adapted to my household or situation.
+- Improved prompt: I'm a project manager living with my partner and our two children, aged 9 and 6, so 4 people at the table. We're moving in 5 weeks, so the kitchen is half packed between moving boxes and I only have basic equipment. Suggest one dinner for tonight that is quick to make (30 minutes maximum), uses few pots and pans, and is kid-friendly (nothing spicy). Give me the answer in English as a short ingredient list for 4 people followed by 4 simple numbered steps.
+- Result: A one-pan chicken and vegetable rice dish ready in 25-30 minutes, with quantities for 4 people and 4 numbered steps, mild seasoning and only one pan, suited to children and a half-packed kitchen.
+- What made the difference: Describing my household (4 people with two kids), my moving-boxes situation and the constraints (30 minutes, few pans, not spicy) plus the exact format let the AI give one precise, usable recipe instead of a vague generic idea.
+
+MESSAGE 3
+- Tool used: ChatGPT
+- Original prompt: explain pensions
+- Result: A generic, adult-oriented explanation of what a pension is, in a short step list with an example salary, not adapted to any audience and too dry for a child.
+- Improved prompt: My 9-year-old child just asked me why their grandmother doesn't work any more. I'm a project manager and a parent, and I want to explain pensions in a simple, kind way. Write an explanation I can read aloud to my child, in English, in under 120 words, using a simple comparison a 9-year-old understands (like a piggy bank). End with one question I can ask my child to check they understood.
+- Result: A short, warm explanation to read aloud, comparing a pension to a piggy bank, explaining that Grandma saved while working and now receives money every month, ending with a question for the child.
+- What made the difference: Telling the AI who the audience is (my 9-year-old asking about Grandma), the goal, a word limit and a child-friendly comparison turned a dry adult definition into a short, warm explanation I could read aloud.
